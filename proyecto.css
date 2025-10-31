@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    height: 180px;
+    font-size: 40px;
+} 
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+ main{
+    height: 100%;
+ }
+ footer{
+    background-color: rgb(68, 67, 67);
+    color: white;
+    font-size: 45px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    height: 170px;
+ }
+ .seccion1{
+    background-color: rgb(243, 243, 243);
+    text-align: center;
+    font-family:monospace ;
+    font-size: 20px;
+    
+ }
+ .sec1-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .seccion2{
+    background-image: url(twen.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    font-family:monospace ;
+    font-size: 20px;
+    color: white;
+ }
+ .seccion3{
+    background-color: black;
+    color: rgb(129, 124, 115);
+    text-align: center;
+    font-family:monospace ;
+    font-size: 20px;
+ }
+ h2{
+    font-size: 25px;
+ }
+ .c1{
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    padding: 20px;
+    margin: 0;
+    width: 650px;
+ }
+ h3{
+    font-size: 49px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.c2{
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    border-radius: 50px;
+    padding: 20px;
+    margin: 0;
+    width: 850px;
+}
+.seccion4{
+   background-color: aliceblue;
+   text-align: center;
+}
+.seccion5{
+   background-image: url(titled.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+}
+nav{
+   background-color: rgb(134, 134, 134);
+   padding: 10px;
+}
+.fot{
+   background-color: rgb(37, 37, 37);
+   color: white;
+   padding: 10px;
+}
+.text1{
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+   font-size: 20px;
+}
+.parte2{
+   background-image: url(xi.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+}
+.r1{
+   text-align: center;
+}
+.parte3{
+   background-color: rgb(14, 14, 14);
+   color: white;
+   text-align: center;
+}
+.area1{
+   background-color: rgb(0, 0, 0);
+   color: rgb(255, 255, 255);
+}
+.area2{
+   background-image: url(fon.jpg);
+   background-position: center;
+   background-attachment: fixed;
+   text-align: center;
+}
+.area3{
+   font-size: 20px;
+}
+.lado1{
+   background-color: rgb(59, 59, 59);
+}
+.par1{
+   background-color: rgb(34, 34, 34);
+   color: rgb(255, 255, 255);
+   padding: 20px;
+   border-radius: 50px;
+   text-align: center;
+   margin: 20px;
+   width: 500px;
+   border-style: solid;
+}
+.lado2{
+   background-image: url(soul3.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+}
+.lado3{
+   background-color: rgb(78, 78, 78);
+}
+.esp{
+   padding: 5px;
+   font-size: 30px;
+   background-color: rgb(0, 0, 0);
+}
+.esp2{
+   padding: 10px;
+   text-align: center;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background-color: black;
+}
+.po1{
+   background-image: url(po5.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-attachment: fixed;
+}
+.lol{
+   background-color: rgb(119, 119, 119);
+   border-radius: 40px;
+   padding: 4px;
+   margin: 10px;
+   width: 600px;
+}
